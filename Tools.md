@@ -1,6 +1,9 @@
 #Front end
+On the front end side, we developed in HTML and CSS with Bootstrap. The background picture of our splash page was taken by Kirsten in Colorado, and edited in Photoshop for transparency. The carousel and navigation bar was implemented with Bootstrap. We used fonts from Google Fonts on the splash page and throughout the website. 
 
 #Back end
+We used Flask.
+
 #Embedding media services
 
 #Slack

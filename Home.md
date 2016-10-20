@@ -25,3 +25,5 @@ Junior, Front End developer
 Senior, Database designer
 
 ##Introduction
+Have you ever wanted to go hiking but don't know where you should look? Have you travelled to a new place and want to know
+what nature is around you to explore? Sweet Outdoors can help answer these questions and more. Many parks websites are hard to use and not intuitive. Sweet Outdoors gathers all of the information you need about parks and recreation and puts it all in one place. It can help you figure out where you should go camping, what events are coming up, and what parks are in each state in the United States.

@@ -1,5 +1,5 @@
 #What is the problem?
-You want to see what parks are near you because you like doing things outside and stuff. But what on earth is somebody in your position going to do? Well there's nothing you can do. You wanna go camping? Sorry you're out of luck. Wanna know if there's an event happening in your area? Too bad because you can't find that out. All these things WERE true but now we have the solution to all of your problems. Introducing SWEetOutdoors, the site that brings together all of your favorite outdoor activities. Find parks, campgrounds and events going on in your area today. 
+Have you ever wanted to go hiking but don't know where you should look? Have you travelled to a new place and want to know what nature is around you to explore? Sweet Outdoors can help answer these questions and more. Many parks websites are hard to use and not intuitive. Sweet Outdoors gathers all of the information you need about parks and recreation and puts it all in one place. It can help you figure out where you should go camping, what events are coming up, and what parks are in each state in the United States.
 
 #What are the use cases?
 ###Parks

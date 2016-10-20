@@ -1,1 +1,1 @@
-How do you set up the Digital Ocean or AWS server?
+We used Amazon Web Services.

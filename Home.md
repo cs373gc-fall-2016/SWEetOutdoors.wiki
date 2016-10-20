@@ -29,11 +29,11 @@ Have you ever wanted to go hiking but don't know where you should look? Have you
 what nature is around you to explore? Sweet Outdoors can help answer these questions and more. Many parks websites are hard to use and not intuitive. Sweet Outdoors gathers all of the information you need about parks and recreation and puts it all in one place. It can help you figure out where you should go camping, what events are coming up, and what parks are in each state in the United States.
 
 ##Design
---info about Restful API--
+--info about RESTful API--
 
 ##Tools
 ###Front end
-yay front end
+On the front end side, we developed in HTML and CSS with Bootstrap. The background picture of our splash page was taken by Kirsten in Colorado, and edited in Photoshop for transparency. The carousel and navigation bar was implemented with Bootstrap. We used fonts from Google Fonts on the splash page and throughout the website. 
 
 ###Back end
 hey 

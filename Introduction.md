@@ -3,10 +3,10 @@ Have you ever wanted to go hiking but don't know where you should look? Have you
 
 #What are the use cases?
 ###Parks
-Find the best parks near you. Whether you want to go a national park with towering mountains and breathtaking views or go for a bike ride somewhere nearby we've got you covered. 
+Our parks page makes it easy for people that are looking for parks near them. It combines all of the information you need to know at a glance, including hours and price of admission. 
 ###Campgrounds
-Looking to go on a camping trip and need to know what amenities will be offered at at different locations, our Campgrounds section will make sure you have a a great experience. 
+Our campgrounds page is useful for people that are looking to go on a camping trip, and are curious what amenities are available. It can help people locate a nearby campground, and from our parks page, locate a campground near the park of their choosing. 
 ###States
-Want to see what parks are close to where you live or see an event happening nearby, our States section will tell you everything you need to know. 
+Our states page will help users that want to know how big a state is (the bigger the state, the more opportunities for parks!) and identify a highly rated park in that state. It can also help identify nearby parks or upcoming events. 
 ###Events
-Looking for something exciting to do? Whether it be running in a marathon or biking event, our Events section will provide you with all the information you need. 
+Our events page is great for people looking for something interesting to do. It offers several different types of activities in various locations. If you find an event you're interested in, a contact email is provided for more information. 

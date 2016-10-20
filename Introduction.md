@@ -5,7 +5,7 @@ You want to see what parks are near you because you like doing things outside an
 ###Parks
 Find the best parks near you. Whether you want to go a national park with towering mountains and breathtaking views or go for a bike ride somewhere nearby we've got you covered. 
 ###Campgrounds
-Looking to go on a camping trip and need to know what amenities will be offered at at different locations. We've got you covered. 
+Looking to go on a camping trip and need to know what amenities will be offered at at different locations. Our Campgrounds section will make sure you have a a great experience. 
 ###States
 Want to see what parks are close to where you live or see an event happening nearby, our states section will tell you everything you need to know. 
 ###Events

@@ -1,0 +1,6 @@
+* [Home](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki)
+* [Introduction](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Introduction)
+* [Design](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Design)
+* [Tools](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Tools)
+* [Hosting](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Hosting)
+* [Other](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Other)

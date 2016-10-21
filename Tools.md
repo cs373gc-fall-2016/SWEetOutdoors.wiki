@@ -2,7 +2,7 @@
 On the front end side, we developed in HTML and CSS with Bootstrap. The background picture of our splash page was taken by Kirsten in Colorado, and edited in Photoshop for transparency. The carousel and navigation bar was implemented with Bootstrap. We used fonts from Google Fonts on the splash page and throughout the website. To make the tables sortable, we used JQuery and [this helpful tutorial](http://blog.teamtreehouse.com/how-to-code-sortable-tabular-data-with-jquery) and the official documentation for [TableSorter](http://tablesorter.com/docs/).
 
 #Back end
-We used Flask.
+We wrote our back end in Python by utilizing the Flask framework. Flask allows us to route URL addresses to specific HTML templates. For the first phase of our project, we are routing each web page in our database to one python method. After we start utilizing a dynamic database for phase two, we will be routing each instance in every table through just one method. 
 
 #Embedding media services
 

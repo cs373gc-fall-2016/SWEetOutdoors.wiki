@@ -5,7 +5,7 @@ On the front end side, we developed in HTML and CSS with Bootstrap. The backgrou
 We wrote our back end in Python by utilizing the Flask framework. Flask allows us to route URL addresses to specific HTML templates. For the first phase of our project, we are routing each web page in our database to one python method. After we start utilizing a dynamic database for phase two, we will be routing each instance in every table through just one method. 
 
 #Embedding media services
-
+For our current media services, we are downloading all image files 
 #Slack
 We used Slack as our primary method of communication. To coordinate our meeting times we set up a channel which we called Meetings where everyone posted the times that they'd be able to get together and work on the project. We also used it to brainstorm ideas and make suggestions on how to proceed. It also allows us to share pictures, files and other media when necessary. Slack consumed a lot of battery life from all of our phones with constant notifications because we integrated it with our GitHub Repo. We also had a channel for brainstorming ideas that was useful in addition to the general, meetings, and GitHub channels. It's a very useful tool for any team that needs to collaborate effectively. 
 

@@ -2,6 +2,6 @@
 * [Introduction](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Introduction)
 * [Design](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Design)
   * [Model](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Model)
+  * [Apiary API](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Apiary)
 * [Tools](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Tools)
 * [Hosting](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Hosting)
-* [Other](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Other)

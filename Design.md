@@ -1,11 +1,17 @@
 #Pillars#
 
 ##Parks##
-Parks are the backbone of SWEet outdoors. Each park has a 6 attributes: name, price, openTime, closeTime, website, and zipcode, as well as a foreign key to the state, and relationships to events and campgrounds. These turn into the attributes shown in the Parks table: a name, an entry price, hours, a website, events coming up nearby, and the nearest campgrounds. Each park instance also has these details, and the page highlights the state the park is located in, with a description.
+Parks are the backbone of SWEet outdoors. Each park has a 6 attributes: name, price, open time, close time, website, and zipcode, as well as a foreign key to the state, and relationships to events and campgrounds. These turn into the attributes shown in the Parks table: a name, an entry price, hours, a website, events coming up nearby, and the nearest campgrounds. Each park instance also has these details, and the page highlights the state the park is located in, with a description.  
+Data Source: [Google Places](https://developers.google.com/places/)
+
+##Campgrounds##
+Campgrounds give people a chance to travel away from home and to stay in lodgings closer to wild than civilized.  Each campground has a 7 attributes: name, latitude, longitude, electricity availability, water availability, sewer access, and whether or not pets are allowed, as well as foreign keys to the park and state the campgorund is located in. These turn into the attributes shown in the Campgrounds table: a name, electricity access value (Yes/No), sewer hookup (Yes/No), Water availability (Yes/No), Pet friendly (Yes/No), park, and state. Each campgrounds instance also has these details, and the page links to the park and state.  
+Data Source: [Active Access's Campground Search API](http://developer.active.com/docs/read/Campground_Search_API)
 
 ##States##
-States are important for categorization, because users of the website are likely to want to view parks, campgrounds, and events near them. Each state has a 6 attributes: name, highest elevation point, population, description, and total area, as well as relationships to campgrounds, parks, and events. These turn into the attributes shown in the States table: a name, an entry price, hours, a website, events coming up nearby, and the nearest campgrounds. Each park instance also has these details, and the page highlights the state the park is located in.
+States are important for categorization, because users of the website are likely to want to view parks, campgrounds, and events near them. Each state has a 6 attributes: name, highest elevation point, population, description, and total area, as well as relationships to campgrounds, parks, and events. These turn into the attributes shown in the States table: a name, highest point, population, total area, biggest park, and next upcoming event. Each state instance also has these details, and the page highlights the biggest park in the state with a description.  
+Data Source: [Wikipedia's MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page)
 
-##Data Sources##
-
-ELIZABETH IS DOING THIS
+##Events##
+Events show users activites such as charity runs and festivals coming up in parks. Each event has a 6 attributes: name, category, start date, contact email, URL, and zipcode, as well as a foreign key to the park and state the event is located in. These turn into the attributes shown in the Events table: a name, category, start date, email, state, and park. Each state instance also has these details, and the page links to the state and park.  
+Data Source: [Active Access's Activity Search API V2](http://developer.active.com/docs/read/v2_Activity_API_Search)

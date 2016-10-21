@@ -7,15 +7,43 @@ EC2 is a web service with the primary goal of making cloud computing easier to m
 ## Amazon Route 53
 Route 53 is Amazon's solution to a Domain Name System for web applications. A Domain Name System translates URL strings into IP addresses. Route 53 was an excellent choice of DNS for our web app because R53 is well designed to be able to connect user requests to several different points of an Amazon Web Service structure. In an earlier version of our project we used another Amazon service, S3, to render HTML pages with CSS in a traditional manner - without Python and Flask. Once we decided to integrate Python and Flask into our project we needed to move to using Amazon's EC2 cloud computing service. Route 53 was designed so well that only two drop down boxes need to be changed to make the transition from S3 to EC2. There are many other abilities that support options like Geo DNS and Latency Based Routing.
 
-#Amazon Web Service Identity and Access Manaement or IAM
+#Amazon Web Service Identity and Access Management or IAM
 IAM essentially allows an account owner to create users with a certain set of permissions. This is useful for shared access among team members, but it is great for allowing secure access to resources for EC2 using applications. Also, its free.
 
 # How We Did it
 1. Setting Up Route 53 as your DNS
   * After buying our domain name from the Namecheap registrar, we had to create a Hosted Zone through Route 53. Route 53 generated a set of Name Servers that we provided to Namecheap so that all incoming url requests for sweetoutdoors.me would go to Amazon.
-  * Now no matter what Amazon Web Service you choose to use, Route 53 has a simple interface to choose what "endpoint" you want to connect two. Two different server instances via EC2 would be two different endpoints.
+  * Now no matter what Amazon Web Service you choose to use, Route 53 has a simple interface to choose what "endpoint" you want to connect to. Two different server instances via EC2 would be two different endpoints.
   * Updating the DNS across the internet can take up to 48 hours.
 
 2. Creating An Ubuntu EC2 Instance
+  * Using EC2 we created a new instance of an Ubuntu cloud server.
+  * EC2 shows the IP address of the server, but provides another option for accessing the instance via an elastic IP which is "attached" to the instance. EC2 does this in such a way that it does not matter what actual IP address our server is using. This is good for being able to stop your instance on one machine and start it on another without having to change what IP a user request is routed to.
 
-3. Creating and Assigning an Elastic IP
+3. Installing Flask, Python, and Apache on our Ubuntu instance
+  * Now we have a fresh image of an Ubuntu server, we need to install our web app tools via apt-get and then pip commands like follows:
+
+`$ sudo apt-get update`  
+`$ sudo apt-get install apache2`  
+`$ sudo apt-get install libapache2-mod-wsgi`  
+`$ sudo apt-get install python-pip`  
+`$ sudo pip install flask`  
+
+4. Cloning our GitHub Repository
+  * We had developed out app locally, now we need to move it over to our instance. To do this we SSH'd into our instance and did the following:
+
+`cd /var/www/`  
+`sudo git clone <GitHub repository>`
+`cd <GitHub repository>`  
+`sudo nano app.wsgi`  
+ 
+  * nano is an editor. We placed this in the file:
+
+`import sys`  
+`sys.path.insert(0, '/var/www/<GitHub repository>')`  
+`from app import application`  
+
+  * then,
+`sudo nano /etc/apache2/sites-enabled/your_sites.conf`  
+
+  * We wrote your_sites.conf to fit our application's needs

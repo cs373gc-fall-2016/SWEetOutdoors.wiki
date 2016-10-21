@@ -12,7 +12,10 @@ IAM essentially allows an account owner to create users with a certain set of pe
 
 # How We Did it
 1. Setting Up Route 53 as your DNS
-* After buying our domain name from the Namecheap registrar, we had to create a Hosted Zone through Route 53. Route 53 generated a set of Name Servers that we provided to Namecheap so that all incoming url requests for sweetoutdoors.me would go to Amazon.
+  * After buying our domain name from the Namecheap registrar, we had to create a Hosted Zone through Route 53. Route 53 generated a set of Name Servers that we provided to Namecheap so that all incoming url requests for sweetoutdoors.me would go to Amazon.
+  * Now no matter what Amazon Web Service you choose to use, Route 53 has a simple interface to choose what "endpoint" you want to connect two. Two different server instances via EC2 would be two different endpoints.
+  * Updating the DNS across the internet can take up to 48 hours.
 
 2. Creating An Ubuntu EC2 Instance
+
 3. Creating and Assigning an Elastic IP

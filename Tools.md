@@ -1,5 +1,5 @@
 #Front end
-On the front end side, we developed in HTML and CSS with Bootstrap. The background picture of our splash page was taken by Kirsten in Colorado, and edited in Photoshop for transparency. The carousel and navigation bar was implemented with Bootstrap. We used fonts from Google Fonts on the splash page and throughout the website. To make the tables sortable, we used JQuery and [this helpful tutorial](http://blog.teamtreehouse.com/how-to-code-sortable-tabular-data-with-jquery).
+On the front end side, we developed in HTML and CSS with Bootstrap. The background picture of our splash page was taken by Kirsten in Colorado, and edited in Photoshop for transparency. The carousel and navigation bar was implemented with Bootstrap. We used fonts from Google Fonts on the splash page and throughout the website. To make the tables sortable, we used JQuery and [this helpful tutorial](http://blog.teamtreehouse.com/how-to-code-sortable-tabular-data-with-jquery) and the official documentation for [TableSorter](http://tablesorter.com/docs/).
 
 #Back end
 We used Flask.

@@ -4,7 +4,7 @@ Welcome to SWEetOutdoors! This site serves as a gateway to your wild side. It al
 ## Developers 
 
 ###[Deidre Crous](https://github.com/didicrous)
-Senior, Front End developer and web design consultant  
+Senior, Front End developer  
 Hi! My name is Didi. I like singing, tacos and spending time outside when I'm not coding. I am currently looking forward to graduating so that I can spend a few months running around Europe.
 
 ###[Ali Darwiche](https://github.com/alidarwiche)
@@ -13,11 +13,11 @@ I'm a senior double majoring in computer science and business, and want to be a 
 
 ###[Elizabeth Haynes](https://github.com/ejjhaynes)
 Junior, Front End developer  
-I'm a junior computer science student. I'm head the UTCS (WiCS) Makers Club, and I'm currently interning for Hewlett Packard Enterprise. I enjoy crafting, specifically crochet.
+I'm a junior computer science student. I'm the head of the UTCS (WiCS) Makers Club, and I'm currently interning for Hewlett Packard Enterprise. I enjoy crafting, specifically crochet.
 
 ###[Asad Mahdi](https://github.com/asadmahdi) 
 Senior, UML designer and database consultant  
-I'm a senior computer science student. I like gaming, NBA, netflix - basically not being physically active.
+I'm a senior computer science student. I like gaming, NBA, Netflix - basically not being physically active.
 
 ###[Matthew Rosenbaum](https://github.com/mgrosen)
 Junior, Web hosting expert  

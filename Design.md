@@ -3,6 +3,7 @@
 ##Parks##
 Parks are the backbone of Sweet Outdoors. Each park has 6 attributes: name, price, open time, close time, website, and zipcode, as well as a foreign key to the state, and relationships to events and campgrounds. These turn into the attributes shown in the Parks table: a name, an entry price, hours, a website, events coming up nearby, and the nearest campgrounds. Each park instance also contains these details, and the page highlights the state the park is located in, with a description.  
 Data Source: [Google Places](https://developers.google.com/places/)
+
 To use Google Places, we scraped a list of national parks from Wikipedia, and a list of state parks from stateparks.com. We then used these lists to query Google Places for national and state parks in the US.
 
 ##Campgrounds##

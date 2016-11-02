@@ -23,8 +23,8 @@ IAM essentially allows an account owner to create users with a certain set of pe
 3. Installing Flask, Python, and Apache on our Ubuntu instance
   * Now we have a fresh image of an Ubuntu server, we need to install our web app tools via apt-get and then pip commands like follows:
 
-  * `$ sudo apt-get update`  
-  * `$ sudo apt-get install apache2`  
+  * `$ sudo apt-get update  
+  * $ sudo apt-get install apache2`  
   * `$ sudo apt-get install libapache2-mod-wsgi`  
   * `$ sudo apt-get install python-pip`  
   * `$ sudo pip install flask`  

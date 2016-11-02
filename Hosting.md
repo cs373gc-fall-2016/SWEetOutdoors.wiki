@@ -32,12 +32,13 @@ $ sudo pip install flask
 
 4. Cloning our GitHub Repository
   * We had developed out app locally, now we need to move it over to our instance. To do this we SSH'd into our instance and did the following:
-
-`cd /var/www/`  
-`sudo git clone <GitHub repository>`
-`cd <GitHub repository>`  
-`sudo nano app.wsgi`  
- 
+```
+cd /var/www/  
+sudo git clone <GitHub repository>
+cd <GitHub repository>  
+sudo nano app.wsgi 
+```
+  
   * nano is an editor. We placed this in the file:
 
 `import sys`  

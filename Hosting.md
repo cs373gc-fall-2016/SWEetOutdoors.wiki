@@ -7,7 +7,7 @@ EC2 is a web service with the primary goal of making cloud computing easier to m
 ## Amazon Route 53
 Route 53 is Amazon's solution to a Domain Name System for web applications. A Domain Name System translates URL strings into IP addresses. Route 53 was an excellent choice of DNS for our web app because R53 is well designed to be able to connect user requests to several different points of an Amazon Web Service structure. In an earlier version of our project we used another Amazon service, S3, to render HTML pages with CSS in a traditional manner - without Python and Flask. Once we decided to integrate Python and Flask into our project we needed to move to using Amazon's EC2 cloud computing service. Route 53 was designed so well that only two drop down boxes need to be changed to make the transition from S3 to EC2. There are many other abilities that support options like Geo DNS and Latency Based Routing.
 
-#Amazon Web Service Identity and Access Management or IAM
+## Amazon Web Service Identity and Access Management or IAM
 IAM essentially allows an account owner to create users with a certain set of permissions. This is useful for shared access among team members, but it is great for allowing secure access to resources for EC2 using applications. Also, its free.
 
 # How We Did it

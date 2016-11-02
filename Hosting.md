@@ -47,7 +47,9 @@ from app import application
 ```
 
   * then,  
-`sudo nano /etc/apache2/sites-enabled/your_sites.conf`  
+```
+sudo nano /etc/apache2/sites-enabled/your_sites.conf  
+```  
 
   * We wrote your_sites.conf to fit our application's needs.  
   * These commands enable the site so that the website can be accessed from the URL  

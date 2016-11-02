@@ -40,15 +40,18 @@ sudo nano app.wsgi
 ```
   
   * nano is an editor. We placed this in the file:
-
-`import sys`  
-`sys.path.insert(0, '/var/www/<GitHub repository>')`  
-`from app import application`  
+```
+import sys  
+sys.path.insert(0, '/var/www/<GitHub repository>')  
+from app import application  
+```
 
   * then,  
 `sudo nano /etc/apache2/sites-enabled/your_sites.conf`  
 
   * We wrote your_sites.conf to fit our application's needs.  
   * These commands enable the site so that the website can be accessed from the URL  
-`sudo a2ensite your_sites`  
-`service apache2 reload`  
+```
+sudo a2ensite your_sites  
+service apache2 reload  
+```

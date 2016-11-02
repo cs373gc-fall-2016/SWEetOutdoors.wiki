@@ -4,7 +4,8 @@
 Parks are the backbone of Sweet Outdoors. Each park has 6 attributes: name, address, phone number, rating, website, and zipcode, as well as a foreign key to the state, and relationships to events. These turn into the attributes shown in the Parks table: **a name, an entry price, hours, a website, events coming up nearby, and the nearest campgrounds.** Each park instance also contains these details, and the page highlights the state the park is located in, with a description.  
 Data Source: [Google Places](https://developers.google.com/places/)
 
-To use Google Places, we scraped a list of national parks from Wikipedia, and a list of state parks from stateparks.com. We then used these lists to query Google Places for national and state parks in the US. **expand **
+To use Google Places, we scraped a list of national parks from Wikipedia, and a list of state parks from stateparks.com. We then used these lists to query Google Places for national and state parks in the US. 
+****expand ****
 
 ##Campgrounds##
 Campgrounds give people a chance to travel away from home and to stay in lodgings so they can find escape in nature. Each campground has the following attributes: name, cost, accessibility, reservation site, email, and zipcode, as well as foreign keys to the park and state the campground is located in. These turn into the attributes shown in the Campgrounds table: **a name, electricity access value (Yes/No), sewer hookup (Yes/No), Water availability (Yes/No), Pet friendly (Yes/No), park, and state**. Each campgrounds instance also has these details, and the page links to what **park** and state the campground belongs to.  

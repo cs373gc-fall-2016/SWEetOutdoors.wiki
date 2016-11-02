@@ -1,1 +1,1 @@
-                                          _Sweet Outdoors 2016_
+#                                          Sweet Outdoors 2016

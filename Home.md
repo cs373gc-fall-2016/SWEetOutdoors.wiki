@@ -4,11 +4,11 @@ Welcome to SWEetOutdoors! This site serves as a gateway to your wild side. It al
 ## Developers 
 
 ###[Deidre Crous](https://github.com/didicrous)
-Senior - Front End developer, database engineer
+Senior - Front End developer, database engineer  
 Hi! My name is Didi. I like singing, tacos and spending time outside when I'm not coding. I am currently looking forward to graduating so that I can spend a few months running around Europe.
 
 ###[Ali Darwiche](https://github.com/alidarwiche)
-Senior - Back end developer, database engineer, API professional
+Senior - Back end developer, database engineer, API professional  
 I'm a senior double majoring in computer science and business, and want to be a technical project manager after graduation. I can hit a C7 vocally.
 
 ###[Elizabeth Haynes](https://github.com/ejjhaynes)
@@ -20,7 +20,7 @@ Senior - UML designer, database consultant, API professional
 I'm a senior computer science student. I like gaming, NBA, Netflix - basically not being physically active.
 
 ###[Matthew Rosenbaum](https://github.com/mgrosen)
-Junior - Web hosting expert, database engineer 
+Junior - Web hosting expert, database engineer  
 I'm a junior computer science student. I like Android development, and I currently work part time. I'm involved with Ignite, a Christian camp for freshman students.
 
 ###[Kirsten Thomas](https://github.com/kethomas)

@@ -4,12 +4,14 @@
 
 The diagram above is a UML Diagram of our database system. We developed this diagram using [yUML](http://yuml.me/). The UML code is as follows:
 
-`[Park|id:int;name: string;cost: int;opentime: int;closetime: int;website: string; zipcode: int; state: State;|]
+`[Park|id:int; name: string; latitude: string; longitude: string; address: string; phone: string; rating: float; website: string; zipcode: string; zipregion: string; photo: string; state: State|]
 [State]++<1-1..*>[Event]
 [State]++<1-1..*>[Park]
-[State|idnum: int;numparks: int;name: string;highestPoint: String;population: int;capital: string|]
-[Event|idnum: int;name: string;category: string;start_date: string;email: string;url: string;city: string;zipcode: int|]
+[State|name: string; description: string; total_area: string; population: string; highestPoint: string|]
+[Event|idnum: int; orgName: string; latitude: string; longitude: string; topics: string; startDate: string; endDate: string; picUrl: string; contactPhoneNum: string; city: string; zipcode: string; zipregion: string; park: Park; state: State|]
 [Event]++<1..*-1>[Park]
-[Campground|id: int;sewer: bool;electric: bool;water: bool;pets: bool;name: string;long: float;lat: float;parkid: Park;stateid: State|]
+[Campground|idnum: int; name: string; description: string; latitude: string; longitude: string; directions: string; phone: string; email: string; zipcode: string; park: Park; state: State|]
 [State]++<1-1..*>[Campground]
 [Park]++<1- 1..*>>*> [Campground]`
+
+Some fields are Strings that other developers may not expect- for instance, total_area, population, and highestPoint. These fields are strings because the API source, Wikipedia, has these fields with commas, so they are read in as strings. The purpose of the zipregion field is to categorize events and campgrounds with parks, because we found that often, campgrounds were not in the exact same zipcode as the park, but they were close. Storing the zipcodes as strings allowed us to use the first three characters as a region without worrying about a zipcode of "001234" being stored as 1234, and having a region of 1 instead of "001". 

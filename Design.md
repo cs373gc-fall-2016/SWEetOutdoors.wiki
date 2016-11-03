@@ -1,26 +1,36 @@
 #Pillars#
 
+
 ##Parks##
-Parks are the backbone of Sweet Outdoors. Each park has 6 attributes: name, address, phone number, rating, website, and zipcode, as well as a foreign key to the state, and relationships to events. These turn into the attributes shown in the Parks table: **a name, an entry price, hours, a website, events coming up nearby, and the nearest campgrounds.** Each park instance also contains these details, and the page highlights the state the park is located in, with a description.  
+Parks are the backbone of Sweet Outdoors. Each park has several attributes behind the scenes: id, name, latitude, longitude, address, phone number, rating, website URL, zipcode, zipregion, and photo URL, as well as a foreign key to the state, and a one to many relationship to events. These turn into the attributes shown in the Parks table: a name, an address, phone number, a website, an event happening nearby soon, and the state the park is in. Each park instance also contains these details, and the page highlights the state the park is located in, with a description, with a list of nearby upcoming events, and a nearby campground if there is one.  
 Data Source: [Google Places](https://developers.google.com/places/)
+
 
 To use Google Places, we scraped a list of national parks from Wikipedia, and a list of state parks from stateparks.com. We then used these lists to query Google Places for national and state parks in the US. 
 ****expand ****
 
-##Campgrounds##
-Campgrounds give people a chance to travel away from home and to stay in lodgings so they can find escape in nature. Each campground has the following attributes: name, cost, accessibility, reservation site, email, and zipcode, as well as foreign keys to the park and state the campground is located in. These turn into the attributes shown in the Campgrounds table: a name, cost, accessibility, website, zipcode, nearby park, and state. Each campgrounds instance also has these details, and the page links to what park and state the campground belongs to.  
-Data Source: [Recreation Information Database](https://ridb.recreation.gov/)
 
-****How did we scrape the data from RIDB? ****
+##Campgrounds##
+Campgrounds give people a chance to travel away from home and to stay in lodgings so they can find escape in nature. Each campground has the following attributes in the database: ID, name, description, latitude, longitude, directions, phone, email, and zipcode, as well as foreign keys to the park and state the campground is located in. These turn into the attributes shown in the Campgrounds table: a name, phone number, email, zipcode, nearby park, and state. Each campgrounds instance also has these details, other than latitude and longitude, and the page links to what park and state the campground belongs to.  
+Data Sources: [Recreation Information Database](https://ridb.recreation.gov/), [Bing](https://msdn.microsoft.com/en-us/library/dd877180.aspx)
+
+
+Scraping:
+The [RIDB API documentation](http://usda.github.io/RIDB/) was very helpful. We actually switched API sources for this phase due to difficulties with keys in our original website, as well as that website’s general sense of being hard to work with and not well formatted. In contrast, this site lists all attributes for each type of data they have, and it explains the relationships between things like Campsites and Facilities, which combined makes our Campground attribute.
+We used the requests library for python to make requests and turn it into a json dictionary that is easy to parse through with Python. We got most of our attributes this way, but the only location data we got was latitude and longitude, and we wanted zipcode and state for linking different pillars together. Originally, we used the Google Geocoding API to get this information, but the free version only allowed 2,500 requests per day, and we had 8,000 campgrounds to process, so we switched over to also using Bing’s Map API. We did some basic error processing to make sure we had all the data we wanted. One other filter we applied before even adding the data to the database was to check if the zipcode of the campground matched a park, as we wanted there to always be a link to a park from a campground, so while scraping the Parks data, we printed out a set of the zipcodes, stored that as a list in the campground scraping file, and checked if the campground’s zip was in that list. If it is, we inserted it into the database.
+
 
 ##States##
-States are important for categorization, because users of the website are likely to want to view parks, campgrounds, and events near them. Each state has 6 attributes: name, highest elevation point, population, description, and total area, as well as relationships to parks and events. These turn into the attributes shown in the States table: a name, highest point, population, total area, recommended park, and an upcoming event in the state. Each state instance also has these details, and the page highlights the recommended park in the state with a description, along with an upcoming event if there is one.  
+States are important for categorization, because users of the website are likely to want to view parks, campgrounds, and events near them. Each state has 6 attributes: name, highest elevation point, population, description, and total area, as well as one to many relationships to parks and events. These turn into the attributes shown in the States table: a name, highest point, population, total area, recommended park, and an upcoming event in the state. Each state instance also has these details, and the page highlights the recommended park in the state with a description, along with an upcoming event if there is one.  
 Data Source: [Wikipedia's MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page)
+
 
 ****How did we scrape the data from Wikipedia? ****
 
+
 ##Events##
-Events show user's activities such as charity runs and festivals coming up in or near state and federal parks. Each event has 6 attributes: name, category, date, event URL, organization, organization URL, and city, as well as a foreign key to the park and state the event is located in. These turn into the attributes shown in the Events table: a name, category, date, organization, city, state, and park. Each state instance also has these details, and the page links to the state the event is in and the closest park to the event.
+Events show user's activities such as charity runs and festivals coming up in or near state and federal parks. Each event has several attributes in the database: ID, organization name (which we are using for the event name), latitude, longitude, topic list, start date, end date, picture url, contact phone number, city, zipcode, and zipregion, as well as a foreign key to the park and state the event is located in. These turn into the attributes shown in the Events table: a name, category (from topics), date, organization, city, state, and park. Each event instance also has these details, and the page links to the state the event is in and the closest park to the event.
 Data Source: [Active Access's Activity Search API V2](http://developer.active.com/docs/read/v2_Activity_API_Search)
+
 
 ****How did we scrape the data for the activities? ****

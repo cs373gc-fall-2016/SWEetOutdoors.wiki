@@ -9,7 +9,6 @@ Hi! My name is Didi. I like singing, tacos and spending time outside when I'm no
 
 ###[Ali Darwiche](https://github.com/alidarwiche)
 Senior - Back end developer, database engineer, API professional
-
 I'm a senior double majoring in computer science and business, and want to be a technical project manager after graduation. I can hit a C7 vocally.
 
 ###[Elizabeth Haynes](https://github.com/ejjhaynes)

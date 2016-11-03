@@ -25,7 +25,7 @@ States are important for categorization, because users of the website are likely
 Data Source: [Wikipedia's MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page)
 
 
-****How did we scrape the data from Wikipedia? ****
+
 We used wptools and wikipedia which are wrappers for the MediaWiki API. WPTOOLS allows you to obtain the the information from the infobox that is located on the side of many Wikipedia pages. We were able to extract our attributes from this with the following code:
 
 _state = wptools.page("Texas").get_parse() #saying state.infobox at this point gets you all the content from the infobox_

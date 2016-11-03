@@ -1,11 +1,11 @@
-We have four models: **states**, **parks**, **campgrounds** and **events**. These models connect to one another, for example, states have a number campgrounds and those campgrounds belong to the same state.
+We have four models: **states**, **parks**, **campgrounds** and **events**. These models connect to one another, for example, states have a number of campgrounds and those campgrounds belong to the same state.
 
 # Requesting Data
 
 ### Specific Park
-Our RESTful API allows users to request data models from our database by specifying attributes. For example if you wanted to get a specific park in Texas (say Zilker Park), then you would submit a get request with the parks park_id (Zilker Park's park_id = 0). A sample request would be as follows:
+Our RESTful API allows users to request data models from our database by specifying attributes. For example if you wanted to get a specific park in Texas (say Big Bend), then you would submit a get request with the parks park_id (Big Bend's park_id = 2). A sample request would be as follows:
 
-`http://sweetoutdoors.me/parks/0`
+`http://sweetoutdoors.me/parks/2`
 
 **Note:** The number appended at the end of the URL is the park_id for the Park the user is requesting information on. 
 
@@ -13,14 +13,18 @@ Once a get request has been made, a response will be returned to the user in a J
 
 `[
     {
-        "idnum": "0",
-        "name": "Zilker Metropolitan Park",
-        "price": "0",
-        "opentime": "5",
-        "closetime": "0",
-        "website": "http://austintexas.gov/department/zilker-metropolitan-park",
-        "zipcode": "78705",
-        "state_id_fk": "0"
+                "idnum": "2",
+                "name": "Big Bend National Park",
+                "latitude": "29.1275",
+                "longitude": "103.2425",
+                "address": "PO Box 129 Big Bend National Park",
+                "phone": "(432) 477-2251",
+                "rating": "4.7",
+                "website": "https://www.nps.gov/bibe/index.htm",
+                "zipcode": "79834",
+                "photo_url": "https://farm3.staticflickr.com/2814/11052915046_4be39145f4_b.jpg",
+                "zipregion": "798",
+                "state_id_fk": "0"
     }
 ]`
 
@@ -37,7 +41,7 @@ An example JSON response for this request is as follows:
 `[
     {
         "id": "0",
-        "name": "Zilker Metropolitan Park"
+        "name": "McKinney Falls State Park"
     },
     {
         "id": "1",
@@ -50,5 +54,5 @@ An example JSON response for this request is as follows:
 ]`
 
 ### Apiary
-To find more details about our API, please visit our [Apiary page](http://docs.sweetoutdoors.apiary.io/#)
+Requesting information from our other models is similar to how a user requests information about parks. To find more details about our API, please visit our [Apiary page](http://docs.sweetoutdoors.apiary.io/#)
 

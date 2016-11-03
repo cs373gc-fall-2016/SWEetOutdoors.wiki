@@ -28,5 +28,5 @@ Junior - Front End developer, API professional
 I'm a junior computer science student. I'm interested in human computer interaction and usability, specifically for people with visual impairment. I volunteer with the Texas School for the Blind and Visually Impaired with my sorority, Delta Gamma, in a weekly coding club.
 
 ###[Rambo Wu](https://github.com/wurambo)
-Senior, Database designer  
+Senior, Database designer, API professional  
 I'm a senior computer science student. I like dogs and iced coffee.

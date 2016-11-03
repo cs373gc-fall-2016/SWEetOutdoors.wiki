@@ -27,8 +27,9 @@ Data Source: [Wikipedia's MediaWiki API](https://www.mediawiki.org/wiki/API:Main
 
 ****How did we scrape the data from Wikipedia? ****
 We used WPTOOLS and Wikipedia which are wrappers for the MediaWiki API. WPTOOLS allows you to obtain the the information from the infobox that is located on the side of many Wikipedia pages. We were able to extract our attributes from this with the following code:
-state = wptools.page(i).get_parse()
-landarea = state.infobox["TotalAreaUS"]
+
+state = wptools.page("Texas").get_parse()
+landarea = state.infobox["TotalAreaUS"] #This gets you a Texas' area 
 
 
 

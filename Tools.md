@@ -10,11 +10,11 @@ On the front end side, we developed our website using HTML and CSS. We used Boot
 #Back end
 We wrote our back end in Python by utilizing the Flask framework. Flask allows us to route URL addresses to specific HTML templates. Flask also allows for simple passing of objects between the front end and the back end. We use SQLAlchemy as an Object Relational Model interface for our Postgesql database. This means we can view rows as objects and the columns of the rows as object attributes. Our old SQL statements are now method calls on objects, such that we do not ever explicitly write a SQL statement. So we retrieve the data through SQLAlchemy and then populate HTML template pages by passing in the objects that are returned from our select statements.
 ####List of back end tools
-*Flask
-*SQlAlchemy
-*Amazon Web Services
-*Postresql
-*RESTful API's   
+* Flask
+* SQlAlchemy
+* Amazon Web Services
+* Postresql
+* RESTful API's   
 
 #Embedding media services
 For our current media services, we are downloading all image files. State photos will come from Wikimedia, campground photos are a part of the Campground Search API, event images are a part of the Activity Search API, and park images come from the Google Places API. This way, everything can be scraped and filled in automatically for future phases.

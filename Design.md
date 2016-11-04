@@ -6,8 +6,7 @@ Parks are the backbone of Sweet Outdoors. Each park has several attributes behin
 Data Source: [Google Places](https://developers.google.com/places/)
 
 
-To use Google Places, we scraped a list of national parks from Wikipedia, and a list of state parks from stateparks.com. We then used these lists to query Google Places for national and state parks in the US. 
-****expand ****
+To use Google Places, we scraped a list of national parks from Wikipedia, and a list of state parks from www.stateparks.com. We then used these lists to query Google Places for national and state parks in the US. Once we get the request from Google Places, we check the status attribute to make sure we our query worked. After that, we have to check to make sure that at least 1 result is returned. We then parse the JSON to get all the data for our database. We parse out the rating but if the rating doesn't exist, we parse through all the reviews to get the average rating. We also use try except blocks to store our data, because our API had incomplete data and was missing attributes which would raise KeyError exceptions. After all our data is collected, we add the data into our database.
 
 
 ##Campgrounds##

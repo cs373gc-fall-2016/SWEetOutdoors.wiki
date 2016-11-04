@@ -1,9 +1,4 @@
 #Front end
-* Bootstrab
-* Jquery
-* Google Fonts
-* CSS
-* Angular
 On the front end side, we developed our website using HTML and CSS. We used Bootstrap and Jquery as libraries to make our front end more appealing. With Bootstrap, we were able to set up a grid-like structure for our web pages and design for mobile devices as well as desktops. The background picture of our splash page was taken by Kirsten in Colorado, and edited in Photoshop for transparency. The carousel, card templates, tables and navigation bar was implemented with Bootstrap. We used fonts from Google Fonts on the splash page and throughout the website. To make the tables sortable and use pagination, we used JQuery and CSS with Bootstrap from this helpful tutorial (https://datatables.net/examples/styling/bootstrap.html).
 
 #Back end

@@ -24,8 +24,7 @@ IAM essentially allows an account owner to create users with a certain set of pe
   * EC2 shows the IP address of the server, but provides another option for accessing the instance via an elastic IP which is "attached" to the instance. EC2 does this in such a way that it does not matter what actual IP address our server is using. This is good for being able to stop your instance on one machine and start it on another without having to change what IP a user request is routed to.
 
 3. Installing Flask, Python, and Apache on our Ubuntu instance
-  * Now we have a fresh image of an Ubuntu server, we need to install our web app tools via apt-get and then pip commands like follows:
-```
+  * Now we have a fresh image of an Ubuntu server, we need to install our web app tools via apt-get and then pip commands like follows:```
 $ sudo apt-get update  
 $ sudo apt-get install apache2  
 $ sudo apt-get install libapache2-mod-wsgi  
@@ -41,22 +40,20 @@ sudo git clone <GitHub repository>
 cd <GitHub repository>  
 sudo nano app.wsgi 
 ```
-  
   * nano is an editor. We placed this in the file:
 ```
 import sys  
 sys.path.insert(0, '/var/www/<GitHub repository>')  
 from app import application  
 ```
-
   * then,  
 ```
 sudo nano /etc/apache2/sites-enabled/your_sites.conf  
 ```  
-
   * We wrote your_sites.conf to fit our application's needs.  
   * These commands enable the site so that the website can be accessed from the URL  
 ```
 sudo a2ensite your_sites  
 service apache2 reload  
 ```
+5.

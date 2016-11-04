@@ -14,7 +14,7 @@ We wrote our back end in Python by utilizing the Flask framework. Flask allows u
 * SQlAlchemy
 * Amazon Web Services
 * Postresql
-* RESTful API's   
+* Python
 
 #Embedding media services
 For our current media services, we are downloading all image files. State photos will come from Wikimedia, campground photos are a part of the Campground Search API, event images are a part of the Activity Search API, and park images come from the Google Places API. This way, everything can be scraped and filled in automatically for future phases.

@@ -38,7 +38,7 @@ _wikstate = wikipedia.page("Texas") #gets the page corresponding to what you pas
 
 _summary = wikstate.content #Gets you almost all the text from the corresponding Wikipedia page, in this case Texas_
 
-Then using some coding wizardry we got it down to just the first paragraph which provides some basic info for the state. We then bundle all of our attributes into a state object and add it to the database and we do this for every state. 
+Then using some coding wizardry we got it down to just the first paragraph which provides some basic info for the state. We then bundle all of our attributes into a state object and add it to the database and we do this for every state.
 
 
 

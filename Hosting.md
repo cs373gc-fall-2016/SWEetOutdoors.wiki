@@ -8,7 +8,7 @@ EC2 is a web service with the primary goal of making cloud computing easier to m
 Route 53 is Amazon's solution to a Domain Name System for web applications. A Domain Name System translates URL strings into IP addresses. Route 53 was an excellent choice of DNS for our web app because R53 is well designed to be able to connect user requests to several different points of an Amazon Web Service structure. In an earlier version of our project we used another Amazon service, S3, to render HTML pages with CSS in a traditional manner - without Python and Flask. Once we decided to integrate Python and Flask into our project we needed to move to using Amazon's EC2 cloud computing service. Route 53 was designed so well that only two drop down boxes need to be changed to make the transition from S3 to EC2. There are many other abilities that support options like Geo DNS and Latency Based Routing.
 
 ### Amazon RDS
-RDS allows us to host a database, in this case our project called for a  Postgresql. We simply had to choose Postgres and then change the security groups to allow access to the database. A URL of the form '<dialect>://<username>:<password>@<host>:<port>/<database_name>' is used to connect to our database with Flask SQLAlchemy.
+RDS allows us to host a database, in this case our project called for a  Postgresql. 
 
 ### Amazon Web Service Identity and Access Management or IAM
 IAM essentially allows an account owner to create users with a certain set of permissions. This is useful for shared access among team members, but it is great for allowing secure access to resources for EC2 using applications. Also, its free.
@@ -24,7 +24,8 @@ IAM essentially allows an account owner to create users with a certain set of pe
   * EC2 shows the IP address of the server, but provides another option for accessing the instance via an elastic IP which is "attached" to the instance. EC2 does this in such a way that it does not matter what actual IP address our server is using. This is good for being able to stop your instance on one machine and start it on another without having to change what IP a user request is routed to.
 
 3. Installing Flask, Python, and Apache on our Ubuntu instance
-  * Now we have a fresh image of an Ubuntu server, we need to install our web app tools via apt-get and then pip commands like follows:```
+  * Now we have a fresh image of an Ubuntu server, we need to install our web app tools via apt-get and then pip commands like follows:
+```
 $ sudo apt-get update  
 $ sudo apt-get install apache2  
 $ sudo apt-get install libapache2-mod-wsgi  
@@ -56,4 +57,6 @@ sudo nano /etc/apache2/sites-enabled/your_sites.conf
 sudo a2ensite your_sites  
 service apache2 reload  
 ```
-5.
+5. We created a Postgresql database in Amazon RDS.
+  * We simply had to choose Postgres and then change the security groups to allow access to the database.
+  *  A URL of the form '<dialect>://<username>:<password>@<host>:<port>/<database_name>' is used to connect to our database with Flask SQLAlchemy.

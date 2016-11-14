@@ -5,3 +5,4 @@
   * [Our API](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Our Api)
 * [Tools](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Tools)
 * [Hosting](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Hosting)
+* [User Stories](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/User-Stories) 

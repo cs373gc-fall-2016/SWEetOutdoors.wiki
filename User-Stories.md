@@ -30,12 +30,20 @@ Someone is looking for sports events near them, so they want to search for sport
 
 #Number 8
 
-
+Somebody wants go sightseeing and wants to look up stateparks in their state as well as neighboring states, so they can bring up a list of parks and sort it by state.
 
 #Number 9
 
+Somebody wants to see the what the 3 smallest states are, so they can pull up the states list and sort in increasing order.
+
 #Number 10
+
+As a camper I would like to find a place to camp so I can be closer to nature.
 
 #Number 11
 
+As a hiker I would like to be able to find a hiking trail so I can explore the outdoors
+
 #Number 12
+
+As a biker, I want to be able to find biking trails, so that I can feel the rush of the wind.

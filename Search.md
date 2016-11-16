@@ -1,1 +1,1 @@
-Search Page
+Our website has a search capability. 

@@ -13,6 +13,6 @@ _camp1 = Campground.query.filter(campname).all()_
 
 Then we loop through those results and add them to a set set like below 
 
-_for stuff in camp1:
+_for stuff in camp1:_
 
 _campsand.add(stuff)_

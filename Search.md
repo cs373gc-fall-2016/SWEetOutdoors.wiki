@@ -8,9 +8,11 @@ For the AND results we search the columns of the tables now using the and_ funct
 For example 
 
 _campname = and_(*[Campground.name.like('%'+s+'%') for s in descriptivename])_
+
 _camp1 = Campground.query.filter(campname).all()_
 
 Then we loop through those results and add them to a set set like below 
 
-for stuff in camp1:
-        campsand.add(stuff)
+_for stuff in camp1:_
+
+        _campsand.add(stuff)_

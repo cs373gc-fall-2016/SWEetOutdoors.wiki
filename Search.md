@@ -15,4 +15,4 @@ Then we loop through those results and add them to a set set like below
 
 _for stuff in camp1:
 
-        campsand.add(stuff)_
+_campsand.add(stuff)_

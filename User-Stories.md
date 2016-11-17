@@ -1,4 +1,5 @@
-This is the page for our User Stories.
+# Planning Poker
+Using [www.planitpoker.com](www.planitpoker.com)
 
 ##Number 1
 

@@ -1,5 +1,5 @@
 # Planning Poker
-Using [planITpoker](http://www.planitpoker.com/), our team evaluated 12 user stories. We then implemented the tasks that we thought we could complete and recorded how much time they actually took us in comparison to to our groups expected number of points. To learn more about Planning Poker, click [here](https://dzone.com/articles/introduction-planning-poker) for a useful article on the technique.
+Using [planITpoker](http://www.planitpoker.com/), our team evaluated 10 user stories. We then implemented the tasks that we thought we could complete and recorded how much time they actually took us in comparison to to our groups expected number of points. To learn more about Planning Poker, click [here](https://dzone.com/articles/introduction-planning-poker) for a useful article on the technique.
 
 ###User Story #1
 
@@ -55,7 +55,7 @@ Someone is looking for sports events near them, so they want to search for sport
 
 Estimate: 3 Points
 
-Actual: 3 hours
+Actual: 4 hours
 
 ###User Story #8
 
@@ -63,7 +63,7 @@ Somebody wants go sightseeing and wants to look up state parks in their state as
 
 Estimate: 8 Points
 
-Actual: 
+Actual: 9 hours
 
 ###User Story #9
 
@@ -71,28 +71,13 @@ Somebody wants to see the what the 3 smallest states are, so they can pull up th
 
 Estimate: 1 Points
 
-Actual: 
+Actual: 1 hour
+
 
 ###User Story #10
 
-As a camper I would like to find a place to camp so I can be closer to nature.
-
-Estimate: ?
-
-Actual: 
-
-###User Story #11
-
-As a hiker I would like to be able to find a hiking trail so I can explore the outdoors
-
-Estimate: Coffee
-
-Actual: 
-
-###User Story #12
-
 As a biker, I want to be able to find biking trails, so that I can feel the rush of the wind.
 
-Estimate: 3 Points
+Estimate: 5 Points
 
-Actual: 
+Actual: 9 hours

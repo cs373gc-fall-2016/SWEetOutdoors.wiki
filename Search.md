@@ -17,3 +17,9 @@ Then we loop through those results and add them to a set set like below
 _for stuff in camp1:_
 
 _campsand.add(stuff)_
+
+#Front End
+
+For the front end, we wanted to emulate the behavior of Google. When a user enters a search term, their results
+are displayed in a list format. The matching terms are highlighted in the result. The user has the option to choose
+to display the "and" results or the "or" results. 

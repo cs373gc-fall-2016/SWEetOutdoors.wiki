@@ -2,9 +2,9 @@ Our website has a search capability. It performs both an OR search and an AND se
 
 #Back End
 
-For the OR results, we query each of our tables column's for every term in the user's search using an or_ function. Then add the results to a set in order to avoid duplicate database objects.
+For the OR results, we query each of our tables column's for every term in the user's search using an or_ function. Then add the results to each table's OR set in order to avoid duplicate database objects.
 
-For the AND results, we search the columns of the tables now using the and_ function by passing in a generator for each word in the search string and then unpacking it. We have a separate query for each attribute so that we are scanning through all the data in our database. We then iterate through the lists and add all the database objects to our AND set. 
+For the AND results, we search the columns of the tables now using the and_ function by passing in a generator for each word in the search string and then unpacking it. We have a separate query for each attribute so that we are scanning through all the data in our database. We then iterate through the lists and add all the database objects to each tables' AND set.
 
 For example 
 

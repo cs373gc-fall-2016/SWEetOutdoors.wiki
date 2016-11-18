@@ -6,4 +6,4 @@
   * [Search](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Search) 
 * [Tools](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Tools)
 * [Hosting](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Hosting)
-* [User Stories](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/User-Stories) 
+* [Planning Poker](https://github.com/cs373gc-fall-2016/SWEetOutdoors/wiki/Planning-Poker) 

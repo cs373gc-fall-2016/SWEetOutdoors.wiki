@@ -21,6 +21,4 @@ _campsand.add(stuff)_
 #Front End
 
 For the front end, we wanted to emulate the behavior of Google. When a user enters a search term, their results
-are displayed in a list format. The matching terms are highlighted in the result. The user has the option to choose
-to display the AND results or the OR results. When there are more than ten results, the user will click to another
-page of results.
+are displayed in a list format. The matching terms are highlighted in the result. The AND results are displayed above the OR results in hopes of providing more relevant results. When there are more than ten results, the user will click to another page of results.
